@@ -15,7 +15,6 @@ Features of this kernel:
 ```
 cp working-config-huawei-laptops.config .config
 ```
-
 Then build the kernel
 
 ### Configuring
