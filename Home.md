@@ -1,3 +1,7 @@
+## WARNING
+Do not use this kernel if you need to use the internal (DMIC) or Headphones MIC. 
+The MICs are working but pulseaudio/pipewire do not recognize them properly.
+
 ### Description
 This repository is based on Pop_OS kernel 6.0.12 with my new sound patches on top.
 Features of this kernel:
@@ -40,3 +44,5 @@ sudo tar xvzf alsa-ucm-conf.tar.gz -C /usr/share/alsa --strip-components=1 "*/uc
 
 The current alsa-ucm doesn't properly switch between the DMIC and the Headphone MIC,
 more work is needed here. 
+
+### Open an issue in github if something that is not a limitation that is mentioned here is not working for you.
