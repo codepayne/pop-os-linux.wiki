@@ -37,7 +37,7 @@ and removing headphones, and the speaker volume will be low.
 In order to install the alsa-ucm files you have to run these commands:
 
 ```
-curl -L -o alsa-ucm-conf.tar.gz https://github.com/codepayne/alsa-ucm-conf/archive/refs/heads/acp3x-es83xx.zip
+curl -L -o alsa-ucm-conf.tar.gz https://github.com/codepayne/alsa-ucm-conf/archive/refs/heads/acp3x-es83xx.tar.gz
 sudo tar xvzf alsa-ucm-conf.tar.gz -C /usr/share/alsa --strip-components=1 "*/ucm" "*/ucm2"
 ```
 
