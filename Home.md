@@ -9,7 +9,7 @@ Features of this kernel:
 - No more issues with suspending the laptop since it is based on an older kernel
 - There are no more issues with jack handling, meaning you can insert the headphones,
   remove the headphones during sleep, wake the laptop and the sound should be still working ok.
-- For people that have a hard time configuring the kernel a working config file is inside
+- For people that have a hard time configuring the kernel, a working config file is inside
   the repository. Just copy the file working-config-huawei-laptops.config to .config:
 
 ```
